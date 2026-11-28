@@ -11,4 +11,4 @@
 | V2 | Automatic TX on boot, SI4713 tune-status verification, waterfall and NVS changes |
 | V1 | Initial transmitter adaptation of CYD FM receiver UI |
 
-These changes describe implementation, not a guarantee that every version passed a complete hardware test.
+Detailed historical notes: [UPSTREAM-V7-NOTES.txt](docs/UPSTREAM-V7-NOTES.txt). These changes describe implementation, not a guarantee that every version passed a complete hardware test.
