@@ -4,6 +4,8 @@
 
 A touchscreen FM transmitter controller for the SI4713, derived from the CYD FM receiver interface. Source available for noncommercial projects only. **Sale and commercial use of the licensed project are prohibited.** See [LICENSE](LICENSE). This is not OSI-defined open source.
 
+[Polish quick start](docs/README_PL.md) · [Wiring diagram](docs/wiring.svg) · [Technical references](docs/REFERENCES.md) · [Third-party licenses](THIRD_PARTY.md)
+
 ## Features
 
 - 87.50–108.00 MHz, 50 kHz fine and 500 kHz coarse tuning.
@@ -16,6 +18,8 @@ A touchscreen FM transmitter controller for the SI4713, derived from the CYD FM 
 > RF warning: V7 automatically starts transmitting on every boot. First test in a suitable shielded RF setup or correctly matched and terminated test arrangement; comply with local radio rules. A power setpoint in dBµV is not radiated ERP.
 
 ## Connections
+
+![Logical wiring diagram](docs/wiring.svg)
 
 | ESP32 CYD | SI4713 module |
 |---|---|
